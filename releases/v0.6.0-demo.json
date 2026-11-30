@@ -1,0 +1,7 @@
+{
+  "version": "v0.6.0-demo",
+  "platform": "Windows x86_64",
+  "asset": "Arche-v0.6.0-demo-win64.zip",
+  "sha256": "ae4b8bd37b027dcc5a5f850b03fbd208db6d4651465e4a4e15c767925e3a0e08",
+  "exe_sha256": "232767254992eee058d16aff230b57b6de87894a65e0ffb8b558e50deb140a51"
+}
