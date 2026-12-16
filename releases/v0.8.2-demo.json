@@ -1,0 +1,8 @@
+{
+  "version": "v0.8.2-demo",
+  "platform": "Windows x86_64",
+  "patch_only": true,
+  "pck_sha256": "8f29a60f14259cc0c8fcd40a407d6aff2bd357db8c82428bb987ffa8cf99c3ee",
+  "exe_sha256": "232767254992eee058d16aff230b57b6de87894a65e0ffb8b558e50deb140a51",
+  "baseline_url": "https://github.com/aister9/Arche-releases/releases/tag/v0.8.0-demo"
+}
